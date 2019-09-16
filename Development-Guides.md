@@ -1,5 +1,5 @@
 # **Summary of Current Project Status**
-* In this project, we are creating a proof of concept using **Unity game engine** with **Mirror networking** extension that can support **programmable magic system** in **multiplayer environment**. The basic connection has no problem but there are some bugs on the communication side.
+* In this project, we are creating a proof of concept using **Unity game engine** with **[Mirror](https://mirror-networking.com/xmldocs/articles/General/index.html) networking** extension that can support **programmable magic system** in **multiplayer environment**. The basic connection has no problem but there are some bugs on the communication side.
 * There are other proof of concepts using other game engines like Godot & Unreal4 which are progressing separately and those are not covered here. You can follow up those proof of concepts in [Discord](https://discord.gg/EKh88mh).
 * We are trying to use **Directed Acyclic Graph (DAG)** to model the magic system at the moment. Other models are welcomed but we will prioritize this model unless it is identified as unworkable.
 * There are almost no progress on the graphical designs.

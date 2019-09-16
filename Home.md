@@ -1,7 +1,8 @@
-Welcome to the cs_mp wiki!
-You can look the [Getting Started Page](https://github.com/codespellv3/cs_mp/wiki/Getting-Started) for info on how to download and run the game.
+Welcome to the **CodeSpell Version 3 Multiplayer** wiki!
 
-If you would like to help with the development, you can look in the Development Guide
+You can look at the [Getting Started Page](https://github.com/codespellv3/cs_mp/wiki/Getting-Started) for information on how to download and run the game project on Unity Editor.
 
-You can also join the Discord channel:
+If you would like to help with the development, you can look into the Development Guide.
+
+You can also join the Discord channel (_Not very responsive recently_):
 https://discord.gg/EKh88mh
